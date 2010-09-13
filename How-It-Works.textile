@@ -16,6 +16,6 @@ These keywords are rewritten to functions @__xhpAttributeDeclaration@, @__xhpChi
 
 h1. Bonus
 
-PHP currently only allows you to use the @[]@ operator on variables. This is just a stupid restriction so I figured while I was mucking around with PHP's syntax I might as well fix this. In XHP when you use the @[]@ operator on something that would be a syntax error in vanilla PHP it will rewrite it into a call to @__xhp_idx()@. For instance, @foo()['bar']@ will become @__xhp_idx(foo(), 'bar')@. @__xhp_idx@ is a C function defined in the PHP extension which behaves identically to the @[]@ operator.
+PHP currently only allows you to use the @[]@ operator on variables. This is just an unneeded restriction so I figured while I was working with PHP's syntax that I might as well solve this. In XHP when you use the @[]@ operator on something that would be a syntax error in vanilla PHP it will rewrite it into a call to @__xhp_idx()@. For instance, @foo()['bar']@ will become @__xhp_idx(foo(), 'bar')@. @__xhp_idx@ is a C function defined in the PHP extension which behaves identically to the @[]@ operator.
 
 Note: This feature is off by default. To enable it, see [[Configuration]].
