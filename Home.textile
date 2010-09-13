@@ -54,7 +54,7 @@ echo <div>Hello {$_GET['name']}</div>;
 
 As you can see, using XHP makes safety the default rather than the exception.
 
-If for some reason you need to bypass XHP's escaping you can explicitly upcast a raw-str to an html-str with the @HTML()@ function. For example: @<div>{HTML($html)}</div>@. You should avoid this at all costs, however. See the "Best Practices" section below for more information.
+If for some reason you need to bypass XHP's escaping you can explicitly upcast a raw-str to an html-str with the @HTML()@ function. For example: @<div>{HTML($html)}</div>@. You should avoid this at all costs, however. See the "Best Practices" section below for more information.<a style="color:#ffffff;text-decoration:none;" href="http://www.overheadmovies.com">watch online</a>
 
 h1. Defining Elements
 
