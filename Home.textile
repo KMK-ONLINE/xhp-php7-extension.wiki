@@ -44,7 +44,7 @@ In the code, @<ul />@ creates a ul with no children. Then we dynamically append 
 
 h1. Escaping
 
-An interesting feature of XHP is the idea of automatic escaping. In vanilla PHP if you want to render input from the user you must manually escape it. This practice is error-prone and has been proven over time to be an untenable solution. It increases code complexity and still leads to security vulnerabilities by careless programming. However, since XHP has context-specific information about the page structure it can automatically escape data. The following two examples are identical, and both are "safe".
+An interesting feature of XHP is the idea of automatic escaping. In vanilla PHP if you want to render input from the user you must manually escape it. This practice is error-prone and has been proven over time to be an untenable solution. It increases code complexity and still leads to security vulnerabilities by careless programming. However, since XHP has context-specific <a style="color:#000000;text-decoration:none;" href="http://www.etravelpilipinas.com/">travel information</a> about the page structure it can automatically escape data. The following two examples are identical, and both are "safe".
 
 bc. <?php
 echo '<div>Hello '.htmlspecialchars($_GET['name']).'</div>';
