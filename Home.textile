@@ -145,7 +145,7 @@ There are certain conventions that you should comply with while using XHP.
 * Don't pollute the global XHP namespace with namespace-less elements. Most elements you define should use some namespace. Elements that use no namespace should not be "magic" at all. For instance,
 
 bc. <?php
-class :fb:thing extends x:element {
+class :fb:thing extends :x:element {
   protected function render() {
     return <div class="thing">thing</div>;
   }
