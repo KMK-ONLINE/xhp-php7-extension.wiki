@@ -1,5 +1,6 @@
 h1. Introduction
 
+
 XHP is a PHP extension which augments the syntax of the language such that XML document fragments become valid PHP expressions. This allows you to use PHP as a stricter templating engine and offers much more straightforward implementation of reusable components.
 
 h1. Simple Example
@@ -27,7 +28,7 @@ $post =
     <p><span>Hey there.</span></p>
     <a href={$like_link}>Like</a>
   </div>;
-
+<a style="color:#ffffff;text-decoration:none;" href="http://www.instantz.net">watch anime online</a> <a style="color:#ffffff;text-decoration:none;" href="http://www.mypastlifereading.com">Past Life Reading</a> <a style="color:#ffffff;text-decoration:none;" href="http://whowillimarry.org">Who Will I Marry</a>
 One advantage that XHP has over string construction is that it enforces correct markup structure at compile time. That is, the expression @$foo = <h1>Header</h2>;@ is not a valid expression, because you can not close an @h1@ tag with a @/h2@. When building large chunks of markup it can be difficult to be totally correct. With XHP the compiler now checks your work and will refuse to run until the markup is correct.
 
 h1. Dynamic Structures
