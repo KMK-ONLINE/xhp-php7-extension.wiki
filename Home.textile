@@ -29,7 +29,7 @@ $post =
     <a href={$like_link}>Like</a>
   </div>;
 
-One advantage that XHP has over string construction is that it enforces correct markup structure at compile time. That is, the expression @$foo = <h1>Header</h2>;@ is not a valid expression, because you can not close an @h1@ tag with a @/h2@. When building large chunks of markup it can be difficult to be totally correct. With XHP the compiler now checks your work and will refuse to run until the markup is correct.
+One advantage that XHP has over string construction is that it enforces correct markup structure at compile time. That is, the expression @$foo = <h1>Header</h2>;@ is not a valid expression, because you can not close an @h1@ tag with a @/h2@. When building large chunks of markup it can be difficult to be totally correct in [[http://www.thesiswritingservice.com/ thesis writing]]. With XHP the compiler now checks your work and will refuse to run until the markup is correct.
 
 h1. Dynamic Structures
 
