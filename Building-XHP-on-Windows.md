@@ -4,9 +4,9 @@ _Disclaimer: This by no means provide a way of building xhp for production envir
 
 Requirements:
 
-* PHP5.5 source
+* PHP 5.5 source
 * Visual Studio 2012 (Express version is Okay)
-* A Linux machine/VM
+* A Linux machine/VM (Optional)
 
 Instructions:
 
@@ -59,7 +59,7 @@ class code_rope {
 #define _ALLOW_KEYWORD_MACROS
 #define ZEND_WIN32_FORCE_INLINE
 
-// This is necessary to export the Dll extensions's functions.
+// This is necessary to export the extensions's functions in the final DLL.
 #define COMPILE_DL_XHP
 ```
 
