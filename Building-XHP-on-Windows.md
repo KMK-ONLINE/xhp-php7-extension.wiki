@@ -33,7 +33,7 @@ Add those files to your project as well.
 ### Fixing problems in compilation
 
 The XHP extension uses GNU rope data structure to manipulate strings quickly. The rope structure is located in the GNU extension to the C++ standard library, but not supported by VC++ and is hard to port. A makeshift replacement would be the standard `string`, which is inferior in terms of running time. To do this we modify `code_rope.hpp` as follows:
-```
+```C++
 //#include <ext/rope>
 //#include <ext/pool_allocator.h>
 
@@ -52,7 +52,7 @@ class code_rope {
 ```
 
 * Next we need to add some necessary preprocessor directives to the beginning of `ext.cpp`:
-```
+```C++
 // Turn off debugging manually here
 #define ZEND_DEBUG 0
 
@@ -64,7 +64,7 @@ class code_rope {
 ```
 
 * The `scanner.lex.cpp` file uses a function named `isatty` which is deprecated in VC++. Replace it with `_isatty`. To use this function we also need to include `stdio.h` and `io.h` such that the beginning of the file looks like this:
-```
+```C++
 #line 2 "scanner.lex.cpp"
 
 #line 4 "scanner.lex.cpp"
@@ -78,7 +78,7 @@ class code_rope {
 ```
 
 * Finally, XHP uses the structure `module_registry` to look for APC in its init function `xhp`. This structure is located in `php5.lib` but has C linkage and will throw an unresolved symbol error. To fix this, we need to look for the definition of `module_registry` in `zend_modules.h`, and add `extern "C"` in front:
-```
+```C++
 extern "C" extern ZEND_API HashTable module_registry;
 ```
 
