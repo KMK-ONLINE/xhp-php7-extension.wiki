@@ -18,4 +18,13 @@ Suppose your PHP source directory is `C:\php-sdk\phpdev\vc11\x86\phpsrc\`, there
 
 Some of the instructions are obsolete. In particular, VC++ does not support preprocessor directives such as `ZEND_DEBUG=0` anymore. We need a workaround described in later part of this article.
 
-Add all XHP source and header files to the project. Some files will be missing since they are automatically generated using tools such as `re2c` and `bison`, both of which are missing on the Windows system. You need a Linux machine 
+Add all XHP source and header files to the project. Some files will be missing since they are automatically generated using tools such as `re2c` and `bison`, both of which are missing on the Windows system. You need a Linux machine to generate those files. Alternatively, you can download the generated files from [this fork](https://github.com/tengyifei/xhp/tree/master/xhp).
+
+The generated files are:
+```
+xhp/fastpath.cpp
+xhp/parser.yacc.cpp
+xhp/parser.yacc.hpp
+xhp/scanner.lex.cpp
+xhp/scanner.lex.hpp
+```
